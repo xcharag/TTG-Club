@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "516433314536",
+    "project_id": "ttg-club",
+    "storage_bucket": "ttg-club.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516433314536:android:4a42ffc343185775a9ff5d",
+        "android_client_info": {
+          "package_name": "com.xchar2.ttgclub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZOzPUZouGQVXXfA8wvxDBgh9eTaZak34"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
